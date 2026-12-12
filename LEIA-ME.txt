@@ -1,0 +1,10 @@
+SIMULADOR DOS COROINHAS — PARÓQUIA NOSSA SENHORA DE NAZARÉ
+
+Abra index.html no navegador. Não necessita servidor, internet ou dependências.
+index.html: estrutura da página.
+estilo.css: identidade visual e responsividade.
+app.js: navegação, simulado, progresso e interações.
+dados.js: módulos, ilustrações e banco de questões.
+
+As imagens estão incorporadas em dados.js. O progresso é salvo localmente no navegador, quando permitido.
+Base: Manual dos Coroinhas (versão A4). As atividades são adaptações didáticas.
